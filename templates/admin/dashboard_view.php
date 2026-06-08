@@ -35,7 +35,12 @@
                     <a href="specialites.php" class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 hover:bg-slate-50 hover:text-slate-900 text-sm font-medium transition">Spécialités</a>
                 </nav>
             </div>
-            <div class="pt-4 border-t border-slate-100 text-xs text-slate-400 font-semibold">Mode Administrateur</div>
+            <div class=" border-t border-slate-100 text-xs text-slate-400 font-semibold">Mode Administrateur
+                <a href="../auth/logout.php" class="flex items-center px-4  text-rose-400 hover:bg-rose-500/10 rounded-xl transition text-sm font-bold">
+                     <span>Se déconnecter</span>
+                </a>
+            </div>
+            
         </aside>
 
         <main class="flex-1 overflow-y-auto p-4 md:p-8 flex items-center justify-center">
@@ -55,6 +60,7 @@
                         Gérer Spécialités
                     </a>
                 </div>
+                 
             </div>
 
         </main>

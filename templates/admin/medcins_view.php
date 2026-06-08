@@ -113,7 +113,7 @@
                                 $m_prenom = is_object($med) ? $med->prenom : $med['prenom'];
                                 $m_specialite = is_object($med) ? $med->specialite : $med['specialite'];
                                 $m_email = is_object($med) ? $med->email : $med['email'];
-                                $m_medecin_id = is_object($med) ? $med->medecin_id : $med['medecin_id'];
+                                $m_medecin_id = is_object($med) ? $med->medecin_id : $med['id'];
                                 
                                 $isActive = ($m_actif == 1);
                             ?>
